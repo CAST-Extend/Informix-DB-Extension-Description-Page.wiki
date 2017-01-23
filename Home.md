@@ -103,7 +103,6 @@ At typical source code delivery would look like the following:
 * Sample file received: Appname.schema
 * typical size: 0.5MB-1 MB
 * Description: Export of all objects definition
-
 * Provide the DB code(.txt file) in "Informix" folder under source code directory
 
 ### Pre-processors for UAs/UIs
